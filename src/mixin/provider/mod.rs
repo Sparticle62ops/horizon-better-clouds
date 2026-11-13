@@ -1,0 +1,9 @@
+//! Upstream package com.qendolin.betterclouds.mixin.provider.
+//!
+//! This Source Code Form is subject to the terms of the Mozilla Public
+//! License, v. 2.0. If a copy of the MPL was not distributed with this
+//! file, You can obtain one at https://mozilla.org/MPL/2.0/.
+//! Rust translation by sparticle, upstream by Qendolin.
+
+pub mod cloudiness_provider;
+pub mod effect_tint_provider;

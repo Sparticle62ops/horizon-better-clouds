@@ -1,0 +1,13 @@
+[package]
+name = "better-clouds"
+version = "1.0.0"
+edition = "2021"
+license = "MPL-2.0"
+description = "Exact 1:1 Rust translation of Qendolin/better-clouds (Better Clouds)"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
