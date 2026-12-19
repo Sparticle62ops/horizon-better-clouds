@@ -51,3 +51,11 @@ pub mod gui;
 pub mod renderdoc;
 pub mod minecraft_seam;
 pub mod platform;
+
+use mod_api::Hooks;
+
+#[derive(Default)]
+struct Mod;
+
+#[mod_api::horizon_mod]
+impl Hooks for Mod {}

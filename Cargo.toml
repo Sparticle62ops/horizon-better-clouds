@@ -9,5 +9,9 @@ description = "Exact 1:1 Rust translation of Qendolin/better-clouds (Better Clou
 path = "src/lib.rs"
 
 [dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }
+
+[workspace]
+exclude = [".horizon"]
